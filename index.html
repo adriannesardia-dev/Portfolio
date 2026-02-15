@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Landing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    :root {
+      --primary-accent: #64eeb9;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #a1ce78, #0d0d0d);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-card {
+      background: linear-gradient(135deg, #245e36, #000504);
+      border-radius: 24px;
+      padding: 40px;
+      color: #fff;
+      max-width: 1100px;
+      width: 100%;
+      box-shadow: 0 30px 80px rgba(0,0,0,.5);
+    }
+    .nav-link {
+      transition: color 0.3s ease;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: var(--primary-accent) !important;
+    }
+    .pill-btn {
+      background: #fff;
+      color: #000;
+      border-radius: 30px;
+      padding: 8px 18px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .modal-content {
+      background: linear-gradient(135deg, #97d8ac, #b8faec);
+      border-radius: 24px;
+      padding: 40px;
+      color: #fff;
+      max-width: 1100px;
+      width: 100%;
+      box-shadow: 0 30px 80px rgba(0,0,0,.5);
+    }
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero-card">
+
+            <!-- NavBar -->
+  <nav class="navbar navbar-expand-lg navbar-dark mb-5">
+    <div class="container-fluid px-0">
+      <a class="navbar-brand fw-bold">PortLofio</a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="login.html">Login</a></li>
+
+            <!-- Modal -->
+            <button type="button" class="btn btn-secondary pill-btn" data-bs-toggle="modal" data-bs-target="#myModal">More about me</button>
+              
+              <div class="modal fade" id="myModal">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+              
+                    <div class="modal-header">
+                      <h4 class="modal-title text-dark">Mag login ka muna BOY</h4>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+              
+                    <div class="modal-body text-dark">
+                      Lorem Ipsum ka sakin
+                    </div>
+              
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+              
+                  </div>
+                </div>
+              </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Body -->
+  <div class="row align-items-center">
+    <div class="col-lg-7">
+      <p class="hero-sub">Lorem Ipsum</p>
+      <h1 class="hero-title">Lorem<br>Ipsum</h1>
+
+      <p class="mt-3 hero-sub">
+        Lorem Ipsum
+      </p>
+
+      <div class="row mt-4 stats">
+        <div class="col-6 col-md-3">
+          <strong>Lorem</strong><br>
+          <small>Ipsum</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <strong>Lorem</strong><br>
+          <small>Ipsum</small>
+        </div>
+        <div class="col-6 col-md-3 mt-3 mt-md-0">
+          <strong>Lorem</strong><br>
+          <small>Ipsum</small>
+        </div>
+        <div class="col-6 col-md-3 mt-3 mt-md-0">
+          <strong>Lorem</strong><br>
+          <small>Ipsum</small>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-5 text-center mt-5 mt-lg-0">
+  <img src="meme.jpeg" class="img-fluid" alt="Profile">
+</div>
+  </div>
+</div>
+</body>
+</html>
